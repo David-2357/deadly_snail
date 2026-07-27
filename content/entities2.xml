@@ -1,0 +1,18 @@
+<entities version="5" anm2root="gfx/enemies/">
+    <entity
+        id="4002"
+        variant="0"
+        subtype="0"
+        name="Deadly Snail"
+        baseHP="10"
+        boss="0"
+        champion="0"
+        collisionDamage="0"
+        collisionMass="0"
+        friction="1"
+        numGridCollisionPoints="0"
+        shadowSize="0"
+        stageHP="0"
+        anm2path="003.200_intruder.anm2">
+    </entity>
+</entities>
