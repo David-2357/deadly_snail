@@ -14,6 +14,27 @@ local function getPlayer()
 end
 
 -------------------------------------------------
+-- On Immortality player init
+-------------------------------------------------
+local inmortalPlayerType = Isaac.GetPlayerTypeByName("Inmortal")
+
+function mod:OnPlayerInit(player)
+
+    if player:GetPlayerType() == inmortalPlayerType then
+        player:AddCollectible(COLLECTIBLE_DEADLY_SNAIL, 0, false)
+
+        -- Set player speed to 0.75
+        player.MoveSpeed = 0.75
+
+        -- TODO: Remove the snail item from pool
+        -- local pool = game:GetItemPool()
+        -- pool:RemoveCollectible(COLLECTIBLE_DEADLY_SNAIL)
+    end
+end
+
+mod:AddCallback(ModCallbacks.MC_POST_PLAYER_INIT, mod.OnPlayerInit)
+
+-------------------------------------------------
 -- Debug
 -------------------------------------------------
 

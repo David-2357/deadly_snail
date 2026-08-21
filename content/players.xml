@@ -1,0 +1,3 @@
+<players root="gfx/characters/costumes/" portraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
+    <player name="Inmortal" skin="character_001_Isaac.png" hp="6" bombs="0" nameimage="playerName_01_isaac.png" portrait="playerportrait_isaac.png" skinColor="0" birthright="#ISAAC_BIRTHRIGHT"/>
+</players>
