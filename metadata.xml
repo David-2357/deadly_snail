@@ -1,7 +1,7 @@
 <metadata>
 	<name>Deadly_snail</name>
 	<directory>Deadly_snail</directory>
-	<description/>
+	<description>Play as the Snail character (with custom character and menu skin) or pick up the Deadly Snail item: you are immortal to all regular damage, but an unkillable Deadly Snail relentlessly hunts you across every room and kills you on contact. Includes External Item Descriptions (EID) support.</description>
 	<version>1.0</version>
-	<visibility/>
+	<visibility>Public</visibility>
 </metadata>

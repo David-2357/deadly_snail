@@ -1,0 +1,10 @@
+<players root="gfx/characters/costumes/" portraitroot="gfx/ui/stage/" nameimageroot="gfx/ui/boss/">
+    <player
+        name="Snail"
+        skin="character_snail.png"
+        hp="6"
+        nameimage="playername_snail.png"
+        portrait="playerportrait_snail.png"
+        skinColor="-1"
+    />
+</players>

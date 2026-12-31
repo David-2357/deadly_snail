@@ -11,7 +11,7 @@
         collisionMass="0"
         friction="1"
         numGridCollisionPoints="0"
-        shadowSize="0"
+        shadowSize="12"
         stageHP="0"
         anm2path="003.200_intruder.anm2">
     </entity>
