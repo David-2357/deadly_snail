@@ -8,9 +8,9 @@
         boss="0"
         champion="0"
         collisionDamage="0"
-        collisionMass="0"
+        collisionMass="100"
         friction="1"
-        numGridCollisionPoints="0"
+        numGridCollisionPoints="12"
         shadowSize="12"
         stageHP="0"
         anm2path="003.200_intruder.anm2">

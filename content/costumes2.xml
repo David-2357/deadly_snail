@@ -1,3 +1,4 @@
 <costumes anm2root="gfx/characters/">
     <costume id="1" anm2path="costume_snail_shell.anm2" type="none" priority="0" overwriteColor="false"/>
+    <costume id="2" anm2path="costume_snail_antennae.anm2" type="none" priority="0" overwriteColor="false"/>
 </costumes>
